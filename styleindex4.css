@@ -1,0 +1,38 @@
+.highlight {
+  color: brown;
+}
+a {
+  display: block;
+  box-sizing: content-box;
+  height: 100px;
+  width: 100px;
+  background-color: antiquewhite;
+  border: 7px solid;
+  border-color: rgb(7, 134, 111);
+  padding: 30px;
+  margin: 30px;
+}
+div a {
+  display: block;
+  box-sizing: border-box;
+  height: 100px;
+  width: 100px;
+  background-color: antiquewhite;
+  border: 7px solid;
+  border-color: rgb(197, 115, 14);
+  padding: 30px;
+  margin: 30px;
+}
+article ul {
+  color: aqua;
+}
+section ul {
+  display: flex;
+  color: rgb(225, 16, 75);
+}
+div p {
+  display: inline;
+  width: 200px;
+}
+
+
