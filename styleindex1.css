@@ -1,20 +1,13 @@
-.footer {
-  box-sizing: border-box;
-  color: brown;
-  overflow: scroll;
-  height: 100px;
-  width: 100px;
-  background-color: antiquewhite;
-  padding: 30px;
-  border: 7px solid;
-  border-color: blue;
-  margin: 30px;
+header{
+     width: 150px;
+  height: 150px;
+  background-color: rgb(175, 201, 180);
 }
 ul li {
   color: brown;
 }
-body {
-    min-height: 200vh;
+section {
+    min-height: 100vh;
     background-color: antiquewhite;
 }
 .relative {
@@ -56,4 +49,16 @@ div p {
   width: 100px;
   height: 100px;
   background-color: rgb(243, 221, 246);
+}
+.footer {
+  box-sizing: border-box;
+  color: brown;
+  overflow: scroll;
+  height: 100px;
+  width: 100px;
+  background-color: rgb(215, 250, 244);
+  padding: 30px;
+  border: 7px solid;
+  border-color: blue;
+  margin: 30px;
 }
